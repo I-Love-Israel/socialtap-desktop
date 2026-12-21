@@ -36,8 +36,8 @@
   },
   {
     "path": "desktop/config.mjs",
-    "sha256": "15b981e332929f285266fc33dfb598aea789901b71f93b1184e5894eaa814458",
-    "bytes": 1599
+    "sha256": "19a074afec50657ac90d37680bb1ca7297a1316b2c8740a21510264a229c6e8c",
+    "bytes": 1968
   },
   {
     "path": "desktop/diagnose-session.mjs",
@@ -61,12 +61,12 @@
   },
   {
     "path": "desktop/package-lock.json",
-    "sha256": "104a1a43b3d0a46eb9d66ec4a33370f7b0ad476ff0898bcdeb73d8e154f374e6",
+    "sha256": "85fbf8959c20c111a75e31ae8be25c55bdcfa53df8f50122b765b2d702067fa8",
     "bytes": 134024
   },
   {
     "path": "desktop/package.json",
-    "sha256": "b94ed8c2bf33a675742830e4dd6038e370c9a74d92f9dbc1c912a888cfb317d0",
+    "sha256": "e214038c48079f843667167846d0c503c6b2de7bb6d48b732013358d230dfc74",
     "bytes": 1525
   },
   {
@@ -116,8 +116,8 @@
   },
   {
     "path": "desktop/worker.mjs",
-    "sha256": "140285a41753a881e00d589136ac4e91720af397a6d52d9daa83fff11bb9b23f",
-    "bytes": 38982
+    "sha256": "15c5bfba0f775a80a3f4f0d7db7b22b5524ce762447f82c97bb19f28983591db",
+    "bytes": 39021
   },
   {
     "path": "dev.mjs",
@@ -161,8 +161,8 @@
   },
   {
     "path": "tests/desktop-oauth.test.mjs",
-    "sha256": "f1e9741feda278055c421a0576f44df1e4af36b01614279e1fc89d4af68c949d",
-    "bytes": 5182
+    "sha256": "239ce2de5461acd3907daa7fb2464dbc443f1de7cd04bfbf4e87114e4b3865dc",
+    "bytes": 5261
   },
   {
     "path": "tests/desktop-presence-proxy.test.mjs",
@@ -171,8 +171,8 @@
   },
   {
     "path": "tests/desktop-runtime.test.mjs",
-    "sha256": "25c2854fe31af3608d9a1dcd9751b2775eb3259ca274fbdf92afa61846707ca4",
-    "bytes": 10644
+    "sha256": "97cbb58ac81fc8d086e712a4addac618e9c82cc1ab61790467d2e10da3f9080d",
+    "bytes": 11189
   },
   {
     "path": "tests/message-ownership.test.mjs",
@@ -196,7 +196,12 @@
   },
   {
     "path": "worker/index.js",
-    "sha256": "794f441802118fa86b8f9b15ad9cddfa5c354eb6a5e426ea4dcd0a3fac824910",
-    "bytes": 38862
+    "sha256": "7088761800da085698fdac4893da84bd46ade831c1e2f007d423b8eff1d28471",
+    "bytes": 38901
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256": "f77a0d412342e713872f236edbecb058d4197e8b997add6d9d3816854db31702",
+    "bytes": 990
   }
 ]
